@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Secrets / env
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+web-dist/
+
+# Generated vector index (rebuildable from chunks + committed embeddings)
+data/index/
+fixtures/vector-index.json
+fixtures/vector-index-real.json
+
+# Logs / OS
+*.log
+.DS_Store
+screenshots-audit/

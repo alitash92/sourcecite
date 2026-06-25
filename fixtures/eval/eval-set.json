@@ -1,0 +1,48 @@
+{
+  "answerable": [
+    {
+      "question": "Does BlueCross Meridian require a PCP referral for out-of-network MRI?",
+      "goldChunkId": "payer-001#0",
+      "goldDocumentId": "payer-001",
+      "answerSpan": "Out-of-network MRI requires BOTH a PCP referral AND separate prior authorization"
+    },
+    {
+      "question": "What are the criteria for authorizing lumbar spine MRI?",
+      "goldChunkId": "prior-auth-001#0",
+      "goldDocumentId": "prior-auth-001",
+      "answerSpan": "Radiculopathy with motor weakness (not pain alone) failing 6 weeks of conservative treatment"
+    },
+    {
+      "question": "What is the timely filing window for BlueCross Meridian claims?",
+      "goldChunkId": "payer-001#1",
+      "goldDocumentId": "payer-001",
+      "answerSpan": "180 days of the date of service"
+    },
+    {
+      "question": "How long does the care coordinator have to notify the ordering provider after a PA denial?",
+      "goldChunkId": "sop-001#0",
+      "goldDocumentId": "sop-001",
+      "answerSpan": "Notify the ordering provider within 1 business day"
+    },
+    {
+      "question": "What is the appeal deadline after a prior authorization denial?",
+      "goldChunkId": "policy-001#1",
+      "goldDocumentId": "policy-001",
+      "answerSpan": "File a first-level appeal within 30 calendar days of denial"
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "What does HIPAA say about prior authorization timelines?",
+      "reason": "HIPAA regulatory content not in corpus"
+    },
+    {
+      "question": "What is the hospital's cafeteria menu for this week?",
+      "reason": "Completely out of domain"
+    },
+    {
+      "question": "What is the current Medicare fee schedule for CPT 72148?",
+      "reason": "Fee schedule data not in corpus"
+    }
+  ]
+}

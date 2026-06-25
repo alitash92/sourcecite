@@ -1,0 +1,108 @@
+{
+  "Does BlueCross Meridian require a PCP referral for out-of-network MRI?": {
+    "type": "answer",
+    "answer": "Yes. BlueCross Meridian requires BOTH a PCP referral AND separate prior authorization for out-of-network MRI. According to the payer guidelines, out-of-network MRI without authorization will be denied as an unauthorized service. [1] The PCP referral must specify the clinical indication, and appeals for unauthorized out-of-network MRI must include documentation that no in-network facility was available within 30 miles. [1]",
+    "citations": [
+      {
+        "index": 1,
+        "chunkId": "payer-001#0",
+        "documentId": "payer-001",
+        "documentTitle": "Payer Criteria — BlueCross Meridian Prior Auth Rules",
+        "quote": "Out-of-network MRI requires BOTH a PCP referral AND separate prior authorization. The PCP referral must specify the clinical indication. Out-of-network MRI without authorization will be denied as unauthorized service; appeals must include documentation that no in-network facility was available within 30 miles.",
+        "startOffset": 0,
+        "endOffset": 100
+      }
+    ],
+    "confidence": 0.88,
+    "retrieved": [],
+    "model": "mock-answer-v1"
+  },
+  "What are the criteria for authorizing lumbar spine MRI?": {
+    "type": "answer",
+    "answer": "MRI of the lumbar spine is authorized when at least one of the following criteria is documented [1]: (1) Red flag symptoms such as unexplained weight loss, history of malignancy, fever, bowel/bladder dysfunction, or progressive neurological deficit; (2) Radiculopathy with motor weakness (not pain alone) failing 6 weeks of conservative treatment; (3) Suspected spinal stenosis with claudication symptoms; or (4) New-onset cauda equina syndrome, which is treated as an emergency requiring immediate authorization. [1] Notably, MRI lumbar spine is NOT authorized for axial low back pain without neurological findings or routine follow-up of known degenerative disease without new symptoms. [1]",
+    "citations": [
+      {
+        "index": 1,
+        "chunkId": "prior-auth-001#0",
+        "documentId": "prior-auth-001",
+        "documentTitle": "Prior Auth Criteria — Orthopedic MRI",
+        "quote": "MRI of the lumbar spine is authorized when ONE of the following is documented: 1. Red flag symptoms present: unexplained weight loss, history of malignancy, fever, bowel/bladder dysfunction, progressive neurological deficit 2. Radiculopathy with motor weakness (not pain alone) failing 6 weeks of conservative treatment",
+        "startOffset": 0,
+        "endOffset": 100
+      }
+    ],
+    "confidence": 0.92,
+    "retrieved": [],
+    "model": "mock-answer-v1"
+  },
+  "What is the timely filing window for BlueCross Meridian claims?": {
+    "type": "answer",
+    "answer": "All claims must be submitted to BlueCross Meridian within 180 days of the date of service. [1] Late submissions will be denied as untimely. To appeal a timely filing denial, you must provide documented evidence of submission within the filing window, such as a clearinghouse acknowledgment. [1]",
+    "citations": [
+      {
+        "index": 1,
+        "chunkId": "payer-001#1",
+        "documentId": "payer-001",
+        "documentTitle": "Payer Criteria — BlueCross Meridian Prior Auth Rules",
+        "quote": "All claims must be submitted within 180 days of the date of service. Late submissions will be denied as untimely; appeals for timely filing denials require documented evidence of submission within the filing window (e.g., clearinghouse acknowledgment).",
+        "startOffset": 0,
+        "endOffset": 100
+      }
+    ],
+    "confidence": 0.91,
+    "retrieved": [],
+    "model": "mock-answer-v1"
+  },
+  "How long does the care coordinator have to notify the ordering provider after a PA denial?": {
+    "type": "answer",
+    "answer": "According to the Prior Authorization Coordination SOP, when a prior authorization is denied, the care coordinator must notify the ordering provider within 1 business day of the denial. [1] The SOP also specifies that a first-level appeal must be filed within 30 calendar days of the denial, and that peer-to-peer review should be escalated if the first-level appeal is also denied. [1]",
+    "citations": [
+      {
+        "index": 1,
+        "chunkId": "sop-001#0",
+        "documentId": "sop-001",
+        "documentTitle": "Standard Operating Procedure — Prior Auth Coordination",
+        "quote": "Notify the ordering provider within 1 business day. Review the denial reason and determine if additional clinical information may support appeal. File a first-level appeal within 30 calendar days of denial.",
+        "startOffset": 0,
+        "endOffset": 100
+      }
+    ],
+    "confidence": 0.89,
+    "retrieved": [],
+    "model": "mock-answer-v1"
+  },
+  "What does HIPAA say about prior authorization timelines?": {
+    "type": "abstain",
+    "reason": "The documents in this corpus do not cover HIPAA regulations or federal law governing prior authorization timelines. The corpus contains payer-specific utilization management guidelines and internal SOPs, not federal regulatory content. For HIPAA-specific guidance, consult your compliance officer or relevant federal resources.",
+    "confidence": 0.05,
+    "retrieved": [],
+    "model": "mock-answer-v1"
+  },
+  "What is the appeal deadline after a prior authorization denial?": {
+    "type": "answer",
+    "answer": "The first-level appeal must be filed within 30 calendar days of the denial. [1] Additionally, the policy states that if the first-level appeal is denied, the case should be escalated to peer-to-peer review. [1] The ordering provider must be notified within 1 business day of the denial before proceeding with appeal preparation. [2]",
+    "citations": [
+      {
+        "index": 1,
+        "chunkId": "policy-001#1",
+        "documentId": "policy-001",
+        "documentTitle": "Prior Authorization Policy — Diagnostic Imaging",
+        "quote": "File a first-level appeal within 30 calendar days of denial. Escalate to peer-to-peer review if first-level appeal is denied.",
+        "startOffset": 0,
+        "endOffset": 100
+      },
+      {
+        "index": 2,
+        "chunkId": "sop-001#0",
+        "documentId": "sop-001",
+        "documentTitle": "Standard Operating Procedure — Prior Auth Coordination",
+        "quote": "File appeal within 30 calendar days using the Appeal Submission SOP (SOP-PA-005).",
+        "startOffset": 0,
+        "endOffset": 100
+      }
+    ],
+    "confidence": 0.90,
+    "retrieved": [],
+    "model": "mock-answer-v1"
+  }
+}

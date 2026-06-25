@@ -1,0 +1,5 @@
+{
+  "id": "clinical-ops",
+  "name": "Clinical Operations Corpus",
+  "description": "Synthetic clinical policies, payer prior-auth criteria, SOPs, and patient records. All data is fictional — no real PHI, payers, or company names."
+}
