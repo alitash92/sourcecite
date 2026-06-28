@@ -9,6 +9,10 @@ standing corpus of them. Same healthcare-operations vertical, same stack, same
 mock-first / key-free discipline. Synthetic data only — no real PHI, no real payers
 or company names.
 
+![SourceCite landing](screenshots/landing.png)
+
+![SourceCite ask interface](screenshots/ask.png)
+
 ## The trust posture (the product)
 
 1. **Citations to the exact passage** — every answer's claims trace to specific
